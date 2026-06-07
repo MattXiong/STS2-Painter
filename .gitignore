@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+*.dll
+*.pck
+*.pdb
+release/
