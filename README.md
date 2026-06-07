@@ -1,26 +1,76 @@
-# Painter / 画师
+<p align="center">
+  <img src="assets/hero.jpg" alt="Painter character select artwork" width="100%">
+</p>
 
-Painter is a fan-made character mod for **Slay the Spire 2**, built with BaseLib.
+<h1 align="center">Painter / 画师</h1>
 
-画师是一名围绕 **颜料、湿墨、显影、写意/工笔形态** 展开的原创角色。当前版本是公开试玩版，目标是收集稳定性、数值、美术和玩法反馈。
+<p align="center">
+  <strong>A full playable character mod for Slay the Spire 2.</strong><br>
+  Paint the fight before it happens. Let wet ink decide how it ends.
+</p>
 
-## Features
+<p align="center">
+  <a href="https://github.com/MattXiong/STS2-Painter/releases">
+    <img alt="Download" src="https://img.shields.io/badge/download-latest_release-2ea44f?style=for-the-badge">
+  </a>
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.1.0_playtest-d29922?style=for-the-badge">
+  <img alt="Requires BaseLib" src="https://img.shields.io/badge/requires-BaseLib-5865f2?style=for-the-badge">
+  <img alt="Status" src="https://img.shields.io/badge/status-playtest-8a63d2?style=for-the-badge">
+</p>
 
-- New playable character: `画师 / Painter`
-- Custom card pool, relics, potions, powers, and mechanics
-- Paint, Wet Ink, Develop, Freehand, and Fine Line gameplay themes
-- Custom UI assets, card art, character select art, combat visuals, relic icons, potion icons, and energy icon
+---
 
-## Requirements
+## Why Painter?
 
-- Slay the Spire 2
-- BaseLib
+Painter is an original Slay the Spire 2 character built around planning, layering, and explosive payoff.
+
+Instead of only asking “how much damage does this card deal?”, Painter asks:
+
+- Do you build a canvas first, then reveal it?
+- Do you leave enemies soaked in Wet Ink and cash it out later?
+- Do you spend Paint now, or keep it for a stronger turn?
+- Do you enter **Freehand** for flow and tempo, or **Fine Line** for controlled defense?
+
+The goal is a character that feels powerful, expressive, and replayable without becoming a pure number cheat.
+
+## At A Glance
+
+| Area | Included |
+| --- | --- |
+| Character | New playable character: `画师 / Painter` |
+| Cards | Full custom card pool |
+| Mechanics | Paint, Wet Ink, Develop, Freehand, Fine Line |
+| Rewards | Custom relics and potions |
+| Visuals | Card art, icons, UI assets, character select art, combat visuals |
+| Status | Public playtest |
+
+## Core Mechanics
+
+| Mechanic | What It Does |
+| --- | --- |
+| **Paint / 颜料** | A flexible resource used to enhance turns, cards, and payoffs. |
+| **Wet Ink / 湿墨** | A mark placed on enemies that turns future cards into extra pressure. |
+| **Develop / 显影** | Rewards carefully prepared turns by revealing extra value. |
+| **Freehand / 写意** | A fluid style focused on draw, speed, and turn flow. |
+| **Fine Line / 工笔** | A precise style focused on block, control, and measured setup. |
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/cards.jpg" alt="Painter card art overview" width="70%">
+</p>
+
+<p align="center">
+  <img src="assets/systems.png" alt="Painter UI, icons, relics, potions, and powers" width="60%">
+</p>
 
 ## Download
 
-Download the latest zip from the **Releases** page.
+Download the latest zip from:
 
-Current playtest build:
+**[GitHub Releases](https://github.com/MattXiong/STS2-Painter/releases)**
+
+Current playtest package:
 
 ```text
 Painter-v0.1.0-playtest-20260607.zip
@@ -28,10 +78,11 @@ Painter-v0.1.0-playtest-20260607.zip
 
 ## Installation
 
-1. Download the latest release zip.
-2. Extract it.
-3. Copy the extracted `Painter` folder into your BaseLib mod directory.
-4. Start Slay the Spire 2 and choose `画师` on the character select screen.
+1. Install and enable **BaseLib**.
+2. Download the latest Painter release zip.
+3. Extract the zip.
+4. Copy the extracted `Painter` folder into your BaseLib mod directory.
+5. Launch Slay the Spire 2 and choose `画师`.
 
 Expected folder structure:
 
@@ -48,20 +99,38 @@ SlayTheSpire2.app/Contents/MacOS/Mods/Baselib/Painter
 SlayTheSpire2.app/Contents/Resources/Mods/Baselib/Painter
 ```
 
-If the character does not appear, remove any old `Painter` folder and install the new one again.
+If the character does not appear, delete any old `Painter` folder and install the new one again.
 
 ## Playtest Feedback
 
-Helpful feedback includes:
+Please report anything that feels wrong, unclear, or broken.
 
-- Whether the mod loads and the character appears.
-- Whether combat, campfire, shop, relics, potions, and card rewards work normally.
-- Cards or relics that feel too weak, too strong, unclear, repetitive, or abusable.
-- Crashes, soft locks, missing textures, broken text, or visual effects that look wrong.
+Especially useful feedback:
 
-## Status
+- The mod does not load or the character does not appear.
+- Combat, campfire, shop, rewards, relics, or potions break.
+- A card is unclear, repetitive, too weak, too strong, or too easy to loop forever.
+- Missing textures, broken Chinese text, VFX problems, crashes, or soft locks.
 
-This is an early playtest build. The mod is playable, but balance, animation, VFX, and polish are still being adjusted.
+## Current Status
+
+Painter is playable as a public test build.
+
+Still being tuned:
+
+- Balance
+- Animation
+- VFX
+- Card wording
+- Visual polish
+- Relic and potion feel
+
+## Roadmap
+
+- Polish combat and card VFX.
+- Continue balance tuning from playtest feedback.
+- Improve animation quality without breaking the current stable combat model.
+- Prepare a cleaner public source release after asset and license boundaries are finalized.
 
 ## Notice
 
